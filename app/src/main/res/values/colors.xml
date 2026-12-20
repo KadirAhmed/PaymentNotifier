@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_primary">#1E3A5F</color>
+    <color name="navy_dark">#0F172A</color>
+    <color name="accent_teal">#0F766E</color>
+    <color name="bg_surface">#F1F5F9</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="status_overdue_bg">#FEE2E2</color>
+    <color name="status_overdue_text">#991B1B</color>
+    <color name="status_soon_bg">#FEF3C7</color>
+    <color name="status_soon_text">#92400E</color>
+    <color name="status_paid_bg">#DCFCE7</color>
+    <color name="status_paid_text">#166534</color>
+    <color name="status_sched_bg">#E2E8F0</color>
+    <color name="status_sched_text">#334155</color>
+</resources>
