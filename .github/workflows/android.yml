@@ -1,4 +1,3 @@
-
 name: Build Debug APK
 
 on:
@@ -26,11 +25,10 @@ jobs:
           gradle-version: "8.9"
 
       - name: Build Debug APK
-        working-directory: PaymentNotifier
         run: gradle assembleDebug
 
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
         with:
           name: PaymentNotifier-debug-apk
-          path: PaymentNotifier/app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/app-debug.apk
